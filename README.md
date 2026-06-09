@@ -1,0 +1,1 @@
+Campus Utility Portal is a centralized web-based platform developed to simplify and streamline various campus services. The system integrates multiple student-focused utilities into a single dashboard, reducing manual effort and improving accessibility.
